@@ -1,4 +1,4 @@
-{"id": 1, "split": "tune", "type": "answer", "role": "Finance manager", "question": "John doe moved teams. I saw they still have access to OneStream admin are we violating a control?", "controls": ["PS-5", "AC-2"]}
+{"id": 1, "split": "tune", "type": "answer", "role": "Finance manager", "question": "John doe moved teams. I saw they still have admin access to the finance system are we violating a control?", "controls": ["PS-5", "AC-2"]}
 {"id": 2, "split": "test", "type": "answer", "role": "Access reviewer", "question": "three people in finance all use the same finance_admin login. how are we supposed to know who did what?", "controls": ["IA-2", "IA-2(5)", "AC-2(9)"]}
 {"id": 3, "split": "tune", "type": "answer", "role": "Controller", "question": "The same person can set up a new vendor and approve the payment to them. Is that a problem?", "controls": ["AC-5"]}
 {"id": 4, "split": "test", "type": "blank", "role": "HR", "question": "Someone quit on Friday and IT says their login still works. How fast does it have to be shut off?", "controls": ["PS-4", "AC-2", "AC-2(3)"]}
@@ -44,7 +44,7 @@
 {"id": 44, "split": "test", "type": "not_covered", "role": "Controller", "question": "What does SOX Section 404 say management has to sign?", "controls": []}
 {"id": 45, "split": "test", "type": "not_covered", "role": "Retail manager", "question": "What does PCI say about storing credit card numbers after a sale?", "controls": []}
 {"id": 46, "split": "tune", "type": "not_covered", "role": "CFO", "question": "How much should we expect to pay for cyber insurance?", "controls": []}
-{"id": 47, "split": "test", "type": "not_covered", "role": "Access reviewer", "question": "how do I export a user list out of OneStream", "controls": []}
+{"id": 47, "split": "test", "type": "not_covered", "role": "Access reviewer", "question": "how do I export a user list out of our finance system", "controls": []}
 {"id": 48, "split": "tune", "type": "not_covered", "role": "Sales lead", "question": "How long does it take to get ISO 27001 certified?", "controls": []}
 {"id": 49, "split": "test", "type": "not_covered", "role": "Audit manager", "question": "Which of our applications failed the last access review?", "controls": []}
 {"id": 50, "split": "test", "type": "not_covered", "role": "CIO", "question": "are we going to pass our audit this year?", "controls": []}
