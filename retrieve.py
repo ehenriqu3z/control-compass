@@ -10,7 +10,7 @@ def find_ids(question):
     return [control_id for control_id in dict.fromkeys(ids) if control_id in by_id]
 
 
-def retrieve(question, top=5):
+def retrieve(question, top=10):
     exact = [by_id[control_id] for control_id in find_ids(question)]
     similar = [c for c in vector_search(question, top + len(exact)) if c not in exact]
     return (exact + similar)[:top]
