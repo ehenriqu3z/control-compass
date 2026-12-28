@@ -1,0 +1,50 @@
+{"id": 1, "split": "tune", "type": "answer", "role": "Finance manager", "question": "John doe moved teams. I saw they still have access to OneStream admin are we violating a control?", "controls": ["PS-5", "AC-2"]}
+{"id": 2, "split": "test", "type": "answer", "role": "Access reviewer", "question": "three people in finance all use the same finance_admin login. how are we supposed to know who did what?", "controls": ["IA-2", "IA-2(5)", "AC-2(9)"]}
+{"id": 3, "split": "tune", "type": "answer", "role": "Controller", "question": "The same person can set up a new vendor and approve the payment to them. Is that a problem?", "controls": ["AC-5"]}
+{"id": 4, "split": "test", "type": "blank", "role": "HR", "question": "Someone quit on Friday and IT says their login still works. How fast does it have to be shut off?", "controls": ["PS-4", "AC-2", "AC-2(3)"]}
+{"id": 5, "split": "test", "type": "blank", "role": "Compliance analyst", "question": "how often do managers have to sign off on who has access to what", "controls": ["AC-2", "AC-6(7)"]}
+{"id": 6, "split": "tune", "type": "answer", "role": "IT manager", "question": "Half the help desk has domain admin. do they really need that much?", "controls": ["AC-6", "AC-6(5)"]}
+{"id": 7, "split": "test", "type": "answer", "role": "System admin", "question": "do admins need a second account for email and normal stuff or can they use their admin one all day", "controls": ["AC-6(2)"]}
+{"id": 8, "split": "tune", "type": "answer", "role": "IT manager", "question": "Do we need MFA for everyone or just the admins?", "controls": ["IA-2(1)", "IA-2(2)"]}
+{"id": 9, "split": "test", "type": "blank", "role": "Help desk", "question": "what should our password rules be, like length and how often to change it", "controls": ["IA-5(1)", "IA-5"]}
+{"id": 10, "split": "test", "type": "blank", "role": "Help desk", "question": "How many wrong passwords before we lock someone out?", "controls": ["AC-7"]}
+{"id": 11, "split": "tune", "type": "answer", "role": "Office manager", "question": "people walk away from their desks with everything still up on the screen. is there a rule for that?", "controls": ["AC-11"]}
+{"id": 12, "split": "test", "type": "answer", "role": "Developer", "question": "found a database password typed right into one of our scripts, how bad is that", "controls": ["IA-5(7)"]}
+{"id": 13, "split": "tune", "type": "answer", "role": "Project manager", "question": "We have a consultant logging in from home on their own laptop. What do we need in place?", "controls": ["AC-17", "AC-20"]}
+{"id": 14, "split": "test", "type": "answer", "role": "Procurement", "question": "An outside firm is going to run our payroll. What security stuff do we need them to agree to?", "controls": ["SA-9", "PS-7"]}
+{"id": 15, "split": "test", "type": "answer", "role": "Junior auditor", "question": "what details actually have to show up in a log entry", "controls": ["AU-3"]}
+{"id": 16, "split": "tune", "type": "blank", "role": "System admin", "question": "How long do we need to keep our logs?", "controls": ["AU-11"]}
+{"id": 17, "split": "test", "type": "answer", "role": "Security analyst", "question": "is somebody supposed to be looking at the logs regularly or do we just store them", "controls": ["AU-6"]}
+{"id": 18, "split": "tune", "type": "answer", "role": "Auditor", "question": "Could a system admin wipe the logs of something they did? What's supposed to stop that?", "controls": ["AU-9", "AU-9(4)"]}
+{"id": 19, "split": "test", "type": "answer", "role": "Security analyst", "question": "two servers are 10 minutes apart so our timelines never line up. what covers this?", "controls": ["SC-45", "SC-45(1)", "AU-8"]}
+{"id": 20, "split": "test", "type": "answer", "role": "IT auditor", "question": "A developer pushed a change straight to production and nobody signed off on it. Which control did we miss?", "controls": ["CM-3", "CM-5"]}
+{"id": 21, "split": "tune", "type": "answer", "role": "Developer", "question": "do we have to try changes somewhere else before they go live", "controls": ["CM-3(2)", "CM-4(1)"]}
+{"id": 22, "split": "test", "type": "answer", "role": "New IT director", "question": "I just started and nobody can give me a list of all our servers and laptops. Is that a finding?", "controls": ["CM-8"]}
+{"id": 23, "split": "tune", "type": "answer", "role": "Help desk", "question": "employees keep downloading random apps on their work laptops, can we block that?", "controls": ["CM-11", "CM-7(5)"]}
+{"id": 24, "split": "test", "type": "answer", "role": "System admin", "question": "every server we build ends up set up differently. are we supposed to have a standard?", "controls": ["CM-2", "CM-6"]}
+{"id": 25, "split": "test", "type": "answer", "role": "IT manager", "question": "We back everything up every night but have never tried restoring any of it. Is that good enough?", "controls": ["CP-9(1)"]}
+{"id": 26, "split": "tune", "type": "answer", "role": "Operations lead", "question": "if our data center floods where are we supposed to run things from?", "controls": ["CP-7"]}
+{"id": 27, "split": "test", "type": "answer", "role": "Risk manager", "question": "We wrote a disaster plan two years ago and never practiced it. Does that count?", "controls": ["CP-4"]}
+{"id": 28, "split": "tune", "type": "blank", "role": "Employee", "question": "i clicked a bad link in an email, who do I have to tell and how quickly", "controls": ["IR-6"]}
+{"id": 29, "split": "test", "type": "answer", "role": "CFO", "question": "Do we need something in writing for what to do if we get hacked?", "controls": ["IR-8"]}
+{"id": 30, "split": "test", "type": "blank", "role": "HR", "question": "How often do employees need to take the security training?", "controls": ["AT-2"]}
+{"id": 31, "split": "tune", "type": "answer", "role": "Office manager", "question": "we're sending a pile of old laptops to recycling. do we have to do anything to them first?", "controls": ["MP-6"]}
+{"id": 32, "split": "test", "type": "answer", "role": "Receptionist", "question": "a repair guy was walking around the office by himself with no badge, what should have happened?", "controls": ["PE-3"]}
+{"id": 33, "split": "tune", "type": "blank", "role": "System admin", "question": "how many days do we have to install a security patch once it comes out", "controls": ["SI-2"]}
+{"id": 34, "split": "test", "type": "blank", "role": "Security analyst", "question": "Do we have to scan our systems for weaknesses every month?", "controls": ["RA-5"]}
+{"id": 35, "split": "test", "type": "answer", "role": "Database admin", "question": "Does customer info need to be encrypted when it's just sitting in the database?", "controls": ["SC-28", "SC-28(1)"]}
+{"id": 36, "split": "tune", "type": "answer", "role": "Payroll", "question": "I need to send a file full of social security numbers to our benefits company. How does it need to be protected on the way there?", "controls": ["SC-8", "SC-8(1)"]}
+{"id": 37, "split": "test", "type": "answer", "role": "Hiring manager", "question": "can my new hire get system access before their background check comes back?", "controls": ["PS-3"]}
+{"id": 38, "split": "tune", "type": "answer", "role": "Vendor manager", "question": "Should we be checking up on our software suppliers' security, or is that on them?", "controls": ["SR-6"]}
+{"id": 39, "split": "test", "type": "answer", "role": "Junior auditor", "question": "What does AC-6(7) require?", "controls": ["AC-6(7)"]}
+{"id": 40, "split": "test", "type": "answer", "role": "Compliance analyst", "question": "least functionality requirements", "controls": ["CM-7"]}
+{"id": 41, "split": "tune", "type": "not_covered", "role": "Privacy lead", "question": "What's the fine if we violate GDPR?", "controls": []}
+{"id": 42, "split": "test", "type": "not_covered", "role": "IT manager", "question": "Which MFA vendor should we buy, Okta or Duo?", "controls": []}
+{"id": 43, "split": "tune", "type": "not_covered", "role": "Employee", "question": "how do i reset my password in Workday", "controls": []}
+{"id": 44, "split": "test", "type": "not_covered", "role": "Controller", "question": "What does SOX Section 404 say management has to sign?", "controls": []}
+{"id": 45, "split": "test", "type": "not_covered", "role": "Retail manager", "question": "What does PCI say about storing credit card numbers after a sale?", "controls": []}
+{"id": 46, "split": "tune", "type": "not_covered", "role": "CFO", "question": "How much should we expect to pay for cyber insurance?", "controls": []}
+{"id": 47, "split": "test", "type": "not_covered", "role": "Access reviewer", "question": "how do I export a user list out of OneStream", "controls": []}
+{"id": 48, "split": "tune", "type": "not_covered", "role": "Sales lead", "question": "How long does it take to get ISO 27001 certified?", "controls": []}
+{"id": 49, "split": "test", "type": "not_covered", "role": "Audit manager", "question": "Which of our applications failed the last access review?", "controls": []}
+{"id": 50, "split": "test", "type": "not_covered", "role": "CIO", "question": "are we going to pass our audit this year?", "controls": []}
