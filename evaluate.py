@@ -2,6 +2,7 @@ import json
 
 from search import search
 from vectors import vector_search
+from hybrid import hybrid_search
 
 questions = [json.loads(line) for line in open("questions.jsonl")]
 practice = [q for q in questions if q["split"] == "tune" and q["controls"]]
@@ -20,6 +21,9 @@ def recall(search_function):
 keyword_hits = recall(search)
 print()
 vector_hits = recall(vector_search)
+print()
+hybrid_hits = recall(hybrid_search)
 
 print(f"\nKeyword recall@5: {keyword_hits} of {len(practice)}")
 print(f"Vector recall@5:  {vector_hits} of {len(practice)}")
+print(f"Hybrid recall@5:  {hybrid_hits} of {len(practice)}")
